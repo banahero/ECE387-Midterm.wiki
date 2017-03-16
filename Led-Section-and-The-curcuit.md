@@ -10,8 +10,7 @@ The connection for the sound sensor goes as follows:
 There are four pins available to you on on the sensor, you will connect you GND pin to the GND on the Arduino using a jump wire. After that you will connect your 5v or + on pin to the 5v on the Arduino. Now to get both Analog and digital reading you will connect D0 to D0 and A0 to any of the digital pins, in my case it was pin2.
 
 **Below is the circuit diagram for the sound sensor and the circuit board.**
-https://github.com/banahero/ECE387-Midterm/blob/master/600px-Sidekick_35_1.png
- 
+https://github.com/banahero/ECE387-Midterm/blob/master/600px-Sidekick_35_1.png?raw=true 
 **Code**
 // Arduino pin numbers
 const int DO_pin = 2;
