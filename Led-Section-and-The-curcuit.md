@@ -153,6 +153,9 @@ This image shows the serial monitor with out a delay so it bring the current vol
 This image shows the code with delay in it. Delays make the code print the results slower so your led will stay on for quite a given amount of time
 https://github.com/banahero/ECE387-Midterm/blob/master/Screen%20Shot%202017-03-16%20at%207.03.36%20PM.png?raw=true
 
+This video shows that when i blow into the microphone the different leds mic the volume the led is lit up
+https://github.com/banahero/ECE387-Midterm/blob/master/IMG_1759.MOV
+
 
 
 
