@@ -7,11 +7,12 @@ This is a video demonstration of how you can connect your led to the Arduino.
 https://www.youtube.com/watch?v=e1FVSpkw6q4
 
 The connection for the sound sensor goes as follows: 
-There are four pins available to you on on the sensor, you will connect you GND pin to the GND on the Arduino using a jump wire. After that you will connect your 5v or + on pin to the 5v on the Arduino. Now to get both Analog and digital reading you will connect D0 to D0 and A0 to any of the digital pins, in my case it was pin2
+There are four pins available to you on on the sensor, you will connect you GND pin to the GND on the Arduino using a jump wire. After that you will connect your 5v or + on pin to the 5v on the Arduino. Now to get both Analog and digital reading you will connect D0 to D0 and A0 to any of the digital pins, in my case it was pin2.
+
+https://github.com/banahero/ECE387-Midterm/blob/master/600px-Sidekick_35_1.png
  
 **Code**
 
 
 
-ECE387-Midterm/600px-Sidekick_35_1.png
 
