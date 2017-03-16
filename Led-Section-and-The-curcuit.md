@@ -99,6 +99,8 @@ void loop() {
   Serial.print("-");
   Serial.println(analogRead(AO_pin));
 } 
+
+
 This part is just printing so i can see the volume coming in.
 https://github.com/banahero/ECE387-Midterm/blob/master/Screen%20Shot%202017-03-16%20at%207.01.47%20PM.png
 This image shows the serial monitor with out a delay so it bring the current volume that it is hearing.
