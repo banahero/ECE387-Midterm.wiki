@@ -15,16 +15,23 @@ https://github.com/banahero/ECE387-Midterm/blob/master/600px-Sidekick_35_1.png
 **Code**
 // Arduino pin numbers
 const int DO_pin = 2;
+
 const int AO_pin = 0;
 Above is where i declared the two pins where i what the two analog and digital pins i want to use 
 
 int frequency; // All by leds are declared here 
 int led1 = 3;
+
 int led2 = 4;
+
 int led3 = 5;
+
 int led4 = 6;
+
 int led5 = 7;
+
 int led6 = 8;
+
 int led7 = 9;
 
 
@@ -33,14 +40,22 @@ int led7 = 9;
  
 void setup() { // These are my output leds so led1 goes to an output. 
   pinMode(DO_pin, INPUT);
+
   pinMode(led1, OUTPUT);
+
   pinMode(led2, OUTPUT);
+
   pinMode(led3, OUTPUT);
+
   pinMode(led4, OUTPUT);
+
   pinMode(led5, OUTPUT);
+
   pinMode(led6, OUTPUT);
-  pinMode(led7, OUTPUT);
-  Serial.begin(9600); // Sets the data rate in bits per second
+
+pinMode(led7, OUTPUT);
+  
+Serial.begin(9600); // Sets the data rate in bits per second
 }
 
 This loop is where i decide when my volume is low or high. so if the picture below reads a certain value then it will set the led corresponding to it high then if its below it is will send it low again. 
@@ -94,10 +109,13 @@ void loop() {
     digitalWrite(led7, LOW);
   }
 
-  frequency = analogRead(AO_pin);
-  Serial.print(digitalRead(DO_pin));
-  Serial.print("-");
-  Serial.println(analogRead(AO_pin));
+frequency = analogRead(AO_pin);
+  
+Serial.print(digitalRead(DO_pin));
+  
+Serial.print("-");
+  
+Serial.println(analogRead(AO_pin));
 } 
 
 
