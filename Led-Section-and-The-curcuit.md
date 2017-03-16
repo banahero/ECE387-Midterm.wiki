@@ -65,48 +65,75 @@ void loop() {
     if (frequency > 31) {
     digitalWrite(led1, HIGH);
   }
-    if (frequency < 31) {
+   
+
+  if (frequency < 31) {
     digitalWrite(led1, LOW);
+  
   }
-    if (frequency > 35) {
+    
+
+  if (frequency > 35) {
     digitalWrite(led2, HIGH);
   }
-    if (frequency < 35) {
+    
+
+  if (frequency < 35) {
     digitalWrite(led2, LOW);
   }
-    if (frequency > 40) {
+    
+
+   if (frequency > 40) {
     digitalWrite(led3, HIGH);
   }
+    
+
     if (frequency < 40) {
     digitalWrite(led3, LOW);
   }
+    
+
     if (frequency > 45) {
     digitalWrite(led4, HIGH);
   }
+    
+
     if (frequency < 45) {
     digitalWrite(led4, LOW);
   }
+    
+
     if (frequency > 50) {
     digitalWrite(led5, HIGH);
-  }
+ 
+   }
+    
+
     if (frequency < 50) {
     digitalWrite(led5, LOW);
-  }
+  
+   }
     
-    if (frequency < 55) {
+    
+
+   if (frequency < 55) {
     digitalWrite(led6, HIGH);
-  }
+  
+   }
     
     if (frequency < 55) {
     digitalWrite(led6, LOW);
-  }
+  
+   }
     
     if (frequency < 60) {
     digitalWrite(led7, HIGH);
-  }
+  
+   }
     
     if (frequency < 60) {
     digitalWrite(led7, LOW);
+   
   }
 
 frequency = analogRead(AO_pin);
